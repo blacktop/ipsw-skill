@@ -7,8 +7,9 @@
     {
       "name": "ipsw",
       "source": {
-        "source": "local",
-        "path": "./"
+        "source": "git-subdir",
+        "url": "https://github.com/blacktop/ipsw.git",
+        "path": "./skills"
       },
       "policy": {
         "installation": "AVAILABLE",

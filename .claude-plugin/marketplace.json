@@ -11,7 +11,11 @@
     {
       "name": "ipsw",
       "description": "Apple firmware and binary reverse engineering using the ipsw CLI tool",
-      "source": "./"
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/blacktop/ipsw.git",
+        "path": "skills"
+      }
     }
   ]
 }
